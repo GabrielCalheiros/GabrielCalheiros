@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Gabriel Braga Calheiros 👋
 
-<!--
-**GabrielCalheiros/GabrielCalheiros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer with 4+ years of experience building web applications, REST APIs, automation workflows, and Business Intelligence dashboards in Linux environments.
 
-Here are some ideas to get you started:
+- **Backend & Databases:** Python (Flask, SQLAlchemy, Alembic, Pandas), PHP (Laravel, CodeIgniter), PostgreSQL, MySQL
+- **Frontend:** React, Vue.js, JavaScript, HTML5, CSS3, Bootstrap, AdminLTE, Chart.js
+- **Automation, Quality & Ops:** Linux, Bash (idempotent scripting), `pytest` / `unittest`, GitHub Actions, Gunicorn
+- **Languages:** Portuguese (Native) · English (Fluent)
+- **Availability:** 100% Remote (Brazil / LATAM / Worldwide)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Links
+- Portfolio & Resumes (PT/EN): https://gabrielcalheiros.github.io/PersonalLinks/
+- LinkedIn: https://www.linkedin.com/in/gabriel-braga-calheiros-029458144/
